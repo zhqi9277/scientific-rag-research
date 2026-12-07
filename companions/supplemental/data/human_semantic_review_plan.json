@@ -25,7 +25,7 @@
   ],
   "planned_answer_records": 96,
   "selection": "first twelve preselected diagnostic IDs; no answer scores inspected",
-  "human_records_completed_at_packet_creation": 0,
+  "human_records_completed": 0,
   "fields": [
     "reviewer_id",
     "answer_correctness",

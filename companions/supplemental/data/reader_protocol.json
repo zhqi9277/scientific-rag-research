@@ -35,7 +35,7 @@
   ],
   "endpoint": "http://localhost:5173/v1/chat/completions",
   "route_identity": "user-authorized local proxy; upstream identity unverified",
-  "env_policy": "Project TAOTOKEN variables resolved; local route and model override configured by the authors; project .env unchanged",
+  "env_policy": "Project TAOTOKEN variables resolved; local route/model override explicitly authorized by user, project .env unchanged",
   "system_prompt": "Answer the question directly and concisely using only the supplied scientific evidence. Return exactly two fields: Answer: <answer> and Citations: [E1, E2]. Cite only evidence-block labels that support the answer; if the evidence is insufficient, say so briefly and use Citations: []. Do not include reasoning or meta-commentary.",
   "temperature": 0,
   "max_tokens": 1024,
