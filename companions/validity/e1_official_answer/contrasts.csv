@@ -1,0 +1,45 @@
+cohort,model,budget,metric,contrast,mean_difference,ci95_lower,ci95_upper,query_count,paper_cluster_count
+diagnostic_analysis,deepseek-v4.1-flash,2048,official_answer_f1,gold_evidence-no_context,0.4509398236798889,0.4071608271744473,0.4942367717795638,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,official_answer_f1,gold_evidence-fixed_coverage,0.34407703565331926,0.303025549900186,0.3852827544673565,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,official_answer_f1,gold_evidence-sciunit_coverage,0.35137122948723853,0.30963019789693563,0.3935838645573461,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,official_answer_f1,gold_evidence-lexical_hybrid,0.3469281750913125,0.3054142504104988,0.38909633517197173,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,official_answer_f1,gold_evidence-native_auto_merge,0.34938691174697883,0.30717278526720976,0.39130850157617125,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,gold_evidence-no_context,0.32963655071975695,0.28280451429129305,0.3776592956984845,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,gold_evidence-fixed_coverage,0.25760343064390345,0.21444067049529855,0.30173467939574633,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,gold_evidence-sciunit_coverage,0.2651732382709457,0.22255372771705484,0.3096730148928717,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,gold_evidence-lexical_hybrid,0.26063753017831703,0.21868430371266923,0.3042289482896903,198,162
+diagnostic_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,gold_evidence-native_auto_merge,0.26539296417055896,0.22177206136379218,0.31023843565389286,198,162
+diagnostic_analysis,glm-5.3-flash,2048,official_answer_f1,gold_evidence-no_context,0.40490496475207216,0.3645695686696099,0.44479328034120735,198,162
+diagnostic_analysis,glm-5.3-flash,2048,official_answer_f1,gold_evidence-fixed_coverage,0.30701367471643837,0.268429500199165,0.3453154848778581,198,162
+diagnostic_analysis,glm-5.3-flash,2048,official_answer_f1,gold_evidence-sciunit_coverage,0.30477327754283756,0.2657184612641158,0.3438579591208711,198,162
+diagnostic_analysis,glm-5.3-flash,2048,official_answer_f1,gold_evidence-lexical_hybrid,0.3023748148015622,0.2634962428676246,0.34106603351881565,198,162
+diagnostic_analysis,glm-5.3-flash,2048,official_answer_f1,gold_evidence-native_auto_merge,0.30377637622736275,0.2627805424614605,0.34511718620101,198,162
+diagnostic_analysis,glm-5.3-flash,2048,historical_first_ref_f1,gold_evidence-no_context,0.30525710484302404,0.2641770877832593,0.34635101526108797,198,162
+diagnostic_analysis,glm-5.3-flash,2048,historical_first_ref_f1,gold_evidence-fixed_coverage,0.24009275537956168,0.20023966953161945,0.2796175492099861,198,162
+diagnostic_analysis,glm-5.3-flash,2048,historical_first_ref_f1,gold_evidence-sciunit_coverage,0.24291895702807675,0.20282077522961336,0.28357561501611445,198,162
+diagnostic_analysis,glm-5.3-flash,2048,historical_first_ref_f1,gold_evidence-lexical_hybrid,0.24281332974348244,0.204492172136649,0.28120232633431475,198,162
+diagnostic_analysis,glm-5.3-flash,2048,historical_first_ref_f1,gold_evidence-native_auto_merge,0.2502073040060828,0.21082251238585054,0.289956189884142,198,162
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),512,official_answer_f1,sciunit_coverage-fixed_coverage,-0.00040758160259395836,-0.008816784696212146,0.007948106304710937,1311,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),512,historical_first_ref_f1,sciunit_coverage-fixed_coverage,0.0012214928602313291,-0.00561200195326908,0.00791860418301064,1311,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),1024,official_answer_f1,sciunit_coverage-fixed_coverage,-0.0006018622142927068,-0.00835171250560289,0.007012188838344218,1311,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),1024,historical_first_ref_f1,sciunit_coverage-fixed_coverage,0.0024288640651808587,-0.0037304403047857143,0.008528117033174557,1311,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),2048,official_answer_f1,sciunit_coverage-fixed_coverage,-0.008504745622638895,-0.015371503329915362,-0.001653764512834142,1310,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),2048,historical_first_ref_f1,sciunit_coverage-fixed_coverage,-0.004837498261714737,-0.010515246711522026,0.0008909165098406445,1310,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),4096,official_answer_f1,sciunit_coverage-fixed_coverage,-0.005056357166952002,-0.01060478935349128,0.00042463387938424814,1309,411
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),4096,historical_first_ref_f1,sciunit_coverage-fixed_coverage,-0.004271541017272038,-0.009150232014121613,0.0004887324508369711,1309,411
+reader_analysis,deepseek-v4.1-flash,2048,official_answer_f1,sciunit_coverage-fixed_coverage,0.0015478306359400056,-0.006317388086318843,0.009389581668197458,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,official_answer_f1,sciunit_coverage-lexical_hybrid,-0.0012626142349206457,-0.008610619751062025,0.006064807109160081,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,official_answer_f1,sciunit_coverage-native_auto_merge,0.0007962100012695061,-0.0067039724958979675,0.00832956944116778,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,official_answer_f1,representation_packing_interaction,0.004451097648733507,-0.002899440826490562,0.011858872475170146,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,sciunit_coverage-fixed_coverage,0.0035610728726427872,-0.0028308165534341044,0.010056254298716797,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,sciunit_coverage-lexical_hybrid,0.0005111046382576493,-0.0055516365338880895,0.006537000523078399,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,sciunit_coverage-native_auto_merge,0.002253392786563499,-0.004321002731640817,0.008911546068179132,1312,411
+reader_analysis,deepseek-v4.1-flash,2048,historical_first_ref_f1,representation_packing_interaction,0.004389385044429355,-0.0020642881677179533,0.010969840827619684,1312,411
+reader_analysis,glm-5.3-flash,2048,official_answer_f1,sciunit_coverage-fixed_coverage,0.005378855193739448,-0.002429640158488307,0.01319307147644142,1312,411
+reader_analysis,glm-5.3-flash,2048,official_answer_f1,sciunit_coverage-lexical_hybrid,-0.004330501570194559,-0.011535684255250674,0.002748972404518064,1312,411
+reader_analysis,glm-5.3-flash,2048,official_answer_f1,sciunit_coverage-native_auto_merge,-0.0019881959922896496,-0.010063906251634837,0.006117436110475988,1312,411
+reader_analysis,glm-5.3-flash,2048,official_answer_f1,representation_packing_interaction,0.0020329938093659665,-0.004893009625343752,0.008793790873413882,1312,411
+reader_analysis,glm-5.3-flash,2048,historical_first_ref_f1,sciunit_coverage-fixed_coverage,0.0023649347253430018,-0.004392364222458125,0.00902198284049024,1312,411
+reader_analysis,glm-5.3-flash,2048,historical_first_ref_f1,sciunit_coverage-lexical_hybrid,-0.003991558687050812,-0.010341851855841315,0.002251258833580806,1312,411
+reader_analysis,glm-5.3-flash,2048,historical_first_ref_f1,sciunit_coverage-native_auto_merge,-0.0006184012166183869,-0.007361561046711471,0.006203766640673611,1312,411
+reader_analysis,glm-5.3-flash,2048,historical_first_ref_f1,representation_packing_interaction,0.003323242104044169,-0.002972644368669957,0.009547438392337002,1312,411

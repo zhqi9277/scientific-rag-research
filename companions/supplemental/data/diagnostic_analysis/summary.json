@@ -1,0 +1,407 @@
+{
+  "phase": "diagnostics",
+  "logical_outputs_scored": 796,
+  "unique_response_records_read": 2780,
+  "paired_queries": 198,
+  "cells": [
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "no_context",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.052361202665060225,
+      "multireference_boolean_f1": 0.07779703814032607,
+      "citation_f1_mapped": null,
+      "mapped_queries": 190,
+      "flagged_outputs": 0
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "gold_evidence",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.3819977533848172,
+      "multireference_boolean_f1": 0.6165708416819408,
+      "citation_f1_mapped": null,
+      "mapped_queries": 190,
+      "flagged_outputs": 0
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "fixed_ranked",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.1232697838595001,
+      "multireference_boolean_f1": 0.26372997514364654,
+      "citation_f1_mapped": 0.047332509012950524,
+      "mapped_queries": 190,
+      "flagged_outputs": 1
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "fixed_coverage",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.12439432274091365,
+      "multireference_boolean_f1": 0.25866613589830395,
+      "citation_f1_mapped": 0.04464884467257989,
+      "mapped_queries": 190,
+      "flagged_outputs": 1
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "sciunit_ranked",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.11666215950245966,
+      "multireference_boolean_f1": 0.2611009140794261,
+      "citation_f1_mapped": 0.08938534514049389,
+      "mapped_queries": 190,
+      "flagged_outputs": 2
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "sciunit_coverage",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.11682451511387143,
+      "multireference_boolean_f1": 0.2588697960359477,
+      "citation_f1_mapped": 0.09099961128099435,
+      "mapped_queries": 190,
+      "flagged_outputs": 3
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "lexical_hybrid",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.12136022320650013,
+      "multireference_boolean_f1": 0.2522268443598484,
+      "citation_f1_mapped": 0.1362155388471178,
+      "mapped_queries": 190,
+      "flagged_outputs": 0
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "arm": "native_auto_merge",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.11660478921425825,
+      "multireference_boolean_f1": 0.2605400522791766,
+      "citation_f1_mapped": 0.11948821903930264,
+      "mapped_queries": 190,
+      "flagged_outputs": 0
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "no_context",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.04851973073800526,
+      "multireference_boolean_f1": 0.07410145319902964,
+      "citation_f1_mapped": null,
+      "mapped_queries": 190,
+      "flagged_outputs": 4
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "gold_evidence",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.3537768355810293,
+      "multireference_boolean_f1": 0.5607251775208859,
+      "citation_f1_mapped": null,
+      "mapped_queries": 190,
+      "flagged_outputs": 2
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "fixed_ranked",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.11383746790416265,
+      "multireference_boolean_f1": 0.25470911020543985,
+      "citation_f1_mapped": 0.043770024704187414,
+      "mapped_queries": 190,
+      "flagged_outputs": 14
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "fixed_coverage",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.11368408020146757,
+      "multireference_boolean_f1": 0.252227120506364,
+      "citation_f1_mapped": 0.043819418884576286,
+      "mapped_queries": 190,
+      "flagged_outputs": 12
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "sciunit_ranked",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.11646746014064552,
+      "multireference_boolean_f1": 0.27712815437880384,
+      "citation_f1_mapped": 0.09115211529572745,
+      "mapped_queries": 190,
+      "flagged_outputs": 9
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "sciunit_coverage",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.1108578785529526,
+      "multireference_boolean_f1": 0.26332681331719804,
+      "citation_f1_mapped": 0.09507999026743139,
+      "mapped_queries": 190,
+      "flagged_outputs": 7
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "lexical_hybrid",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.1109635058375469,
+      "multireference_boolean_f1": 0.25835965634226454,
+      "citation_f1_mapped": 0.14218045112781955,
+      "mapped_queries": 190,
+      "flagged_outputs": 8
+    },
+    {
+      "model": "glm-5.3-flash",
+      "arm": "native_auto_merge",
+      "queries": 198,
+      "papers": 162,
+      "answer_f1": 0.10356953157494646,
+      "multireference_boolean_f1": 0.2615097977891678,
+      "citation_f1_mapped": 0.11809764195213111,
+      "mapped_queries": 190,
+      "flagged_outputs": 14
+    }
+  ],
+  "contrasts": [
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-no_context",
+      "mean_difference": 0.32963655071975695,
+      "ci95_lower": 0.28280451429129305,
+      "ci95_upper": 0.3776592956984845,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-fixed_coverage",
+      "mean_difference": 0.25760343064390345,
+      "ci95_lower": 0.21444067049529852,
+      "ci95_upper": 0.30173467939574633,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-sciunit_coverage",
+      "mean_difference": 0.2651732382709457,
+      "ci95_lower": 0.22255372771705484,
+      "ci95_upper": 0.30967301489287175,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-lexical_hybrid",
+      "mean_difference": 0.26063753017831703,
+      "ci95_lower": 0.21868430371266923,
+      "ci95_upper": 0.3042289482896903,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-native_auto_merge",
+      "mean_difference": 0.26539296417055896,
+      "ci95_lower": 0.22177206136379218,
+      "ci95_upper": 0.31023843565389286,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-no_context",
+      "mean_difference": 0.5387738035416147,
+      "ci95_lower": 0.49073573100634754,
+      "ci95_upper": 0.5866853193052468,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-fixed_coverage",
+      "mean_difference": 0.3579047057836369,
+      "ci95_lower": 0.3123764602692193,
+      "ci95_upper": 0.40371803646405047,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-sciunit_coverage",
+      "mean_difference": 0.3577010456459932,
+      "ci95_lower": 0.3122597639427575,
+      "ci95_upper": 0.40507036639710187,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-lexical_hybrid",
+      "mean_difference": 0.3643439973220924,
+      "ci95_lower": 0.3212470047947911,
+      "ci95_upper": 0.4084404806548881,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-native_auto_merge",
+      "mean_difference": 0.35603078940276417,
+      "ci95_lower": 0.30987355131053623,
+      "ci95_upper": 0.4015713711204054,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-no_context",
+      "mean_difference": 0.30525710484302404,
+      "ci95_lower": 0.2641770877832593,
+      "ci95_upper": 0.3463510152610881,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-fixed_coverage",
+      "mean_difference": 0.24009275537956168,
+      "ci95_lower": 0.20023966953161945,
+      "ci95_upper": 0.2796175492099861,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-sciunit_coverage",
+      "mean_difference": 0.24291895702807675,
+      "ci95_lower": 0.20282077522961336,
+      "ci95_upper": 0.28357561501611445,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-lexical_hybrid",
+      "mean_difference": 0.24281332974348244,
+      "ci95_lower": 0.204492172136649,
+      "ci95_upper": 0.28120232633431475,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "answer_f1",
+      "contrast": "gold_evidence-native_auto_merge",
+      "mean_difference": 0.2502073040060828,
+      "ci95_lower": 0.21082251238585056,
+      "ci95_upper": 0.289956189884142,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-no_context",
+      "mean_difference": 0.4866237243218563,
+      "ci95_lower": 0.44115222246173336,
+      "ci95_upper": 0.5323771485775268,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-fixed_coverage",
+      "mean_difference": 0.30849805701452193,
+      "ci95_lower": 0.2661947598788358,
+      "ci95_upper": 0.3505069087777833,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-sciunit_coverage",
+      "mean_difference": 0.2973983642036878,
+      "ci95_lower": 0.25355191260019316,
+      "ci95_upper": 0.3410099071546395,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-lexical_hybrid",
+      "mean_difference": 0.30236552117862137,
+      "ci95_lower": 0.26097475409257664,
+      "ci95_upper": 0.34370886256009225,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    },
+    {
+      "model": "glm-5.3-flash",
+      "metric": "multireference_boolean_f1",
+      "contrast": "gold_evidence-native_auto_merge",
+      "mean_difference": 0.29921537973171813,
+      "ci95_lower": 0.253299925709098,
+      "ci95_upper": 0.34423174113191884,
+      "query_count": 198,
+      "paper_cluster_count": 162
+    }
+  ],
+  "usage_unique_records_as_returned": {
+    "deepseek-v4.1-flash": {
+      "prompt_tokens": 2924050,
+      "completion_tokens": 65882,
+      "total_tokens": 2989932,
+      "credit": 100.80999999999965
+    },
+    "glm-5.3-flash": {
+      "prompt_tokens": 2964268,
+      "completion_tokens": 97351,
+      "total_tokens": 3061619,
+      "credit": 58.03999999999998
+    }
+  },
+  "credit_unit": "not specified by proxy; no currency inferred",
+  "primary_reference_policy": "historical first-reference token F1",
+  "secondary_reference_policy": "max over references; leading yes/true or no/false normalized only against boolean references; not claimed as official QASPER scorer",
+  "intervals": "paired source-paper bootstrap, 20000, pointwise; no equivalence or multiplicity-adjusted superiority inference",
+  "format_flags_scored_with_historical_parser_not_dropped": true,
+  "gold_controls_are_diagnostic_not_answer_upper_bounds": true,
+  "human_semantic_review_completed": 0
+}

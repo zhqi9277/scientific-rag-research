@@ -1,0 +1,7 @@
+{
+  "cells_checked_with_complete_official_evaluate": 36,
+  "missing_predictions": 0,
+  "official_scorer_byte_identity_verified": true,
+  "provider_calls": 0,
+  "excluded_population": "unrequested full-benchmark questions are not included in this parity check"
+}

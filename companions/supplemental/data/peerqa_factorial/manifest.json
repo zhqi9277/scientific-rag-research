@@ -1,0 +1,13 @@
+{
+  "query_count": 136,
+  "papers": 70,
+  "frozen_metric_checks": 2176,
+  "new_provider_calls": 0,
+  "frozen_sources_sha256": {
+    "outputs/runs/paper1_peerqa_external_strong_baselines/predictions.jsonl": "5d4864774b511b5bfb3c9799099fe99569000b932d60baf236a6c0d577bfb578",
+    "outputs/runs/paper1_peerqa_external_strong_baselines/indexes/fixed/dense/units.json": "b7cabeff0f238615b2531d60981a5ff47b2129c29fa76e6b303a51d712f6ecb5",
+    "outputs/runs/paper1_peerqa_external_strong_baselines/indexes/sciunit/dense/units.json": "e06093c804dc4f59fd40f802ca1bf377b1aa3cd2a9d74588622017e4735c521e"
+  },
+  "same_pipeline_identity": "Direct SciUnit vs Fixed, each ranked and coverage; no Atomic substitution",
+  "scope": "Post-hoc retrieval-only external replay; no reference answers or new answer metrics inferred"
+}

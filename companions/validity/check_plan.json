@@ -1,0 +1,19 @@
+{
+  "scope": "Paper 1 post-hoc validity checks; not Paper 2 E0/E1",
+  "e1": "Unmodified official QASPER scorer on saved parsed answers and original annotation lists, with cohort restriction and missing-output handling explicit",
+  "e2": {
+    "gold_population": "same frozen mapped gold element sets",
+    "coverage_metrics": [
+      "legacy_any_touched_ID_ER",
+      "source_token_fraction_ER",
+      "fully_delivered_source_element_ER"
+    ],
+    "span_diagnostic": "exact casefolded deterministic-token alignment; report unalignable/ambiguous spans separately, no fuzzy repair",
+    "queries": "all frozen mapped validation/test questions, 4 budgets",
+    "intervals": "20000 source-paper bootstrap; pointwise; no threshold selected from new outcomes"
+  },
+  "e3": "inspect construction and cached embedding feasibility before new representation runs",
+  "e4": "optional second encoder, not part of present offline validity checks",
+  "frozen_inputs_mutated": false,
+  "new_provider_calls": 0
+}

@@ -1,0 +1,38 @@
+# Frozen final QASPER test treatment. Method settings match full validation.
+experiment: {name: paper1_qa_final_test_sciunit_hybrid_attribution, stage: final-test, seed: 42}
+dataset: {name: qasper, split: test}
+unitization:
+  method: sciunit
+  max_unit_tokens: 768
+  max_graph_hops: 2
+  semantic_threshold: 0.0
+  lambda_token: 0.2
+  deduplicate: true
+  preserve_anchor_coverage: true
+  anchor_first: true
+  require_structural_relations: false
+  selection_relation_weight: 0.5
+  selection_element_weight: 2.0
+  relations: {structural: true, cross_reference: true, scientific_semantic: true}
+  weights: {completeness: 1.0, semantic: 0.5, provenance: 0.2, token_cost: 0.2}
+embedding: {provider: bailian, model_name: bailian, api_style: openai, batch_size: 10, max_workers: 4, timeout: 90, normalize: true, cache_dir: outputs/cache/bailian, retry_attempts: 6, retry_backoff: 3.0}
+retrieval: {type: hybrid, top_k: 50}
+evaluation:
+  answerable_only: true
+  max_queries: 0
+  token_budgets: [512, 1024, 2048, 4096]
+  context_selection: {method: coverage_mmr, relevance_weight: 0.75}
+qa:
+  enabled: true
+  provider: bailian
+  max_new_tokens: 256
+  temperature: 0.0
+  enable_thinking: false
+  system_prompt: "Answer the question directly and concisely using only the supplied scientific evidence. Return exactly two fields: Answer: <answer> and Citations: [E1, E2]. Cite only evidence-block labels that support the answer; if the evidence is insufficient, say so briefly and use Citations: []. Do not include reasoning or meta-commentary."
+  attribution: {enabled: true}
+  max_workers: 4
+  continue_on_error: true
+  timeout: 30
+  cache_dir: outputs/cache/bailian_qa_attribution
+  retry_attempts: 1
+  retry_backoff: 0.0

@@ -1,0 +1,117 @@
+experiment:
+  name: paper1_peerqa_external_strong_baselines
+  stage: external-confirmation
+  seed: 42
+
+dataset:
+  name: peerqa
+  split: test
+  root: data/raw/peerqa
+  projection: mteb/PeerQA
+  retrieval_only: true
+
+external_sources:
+  peerqa_repository: https://github.com/UKPLab/peerqa
+  peerqa_commit: d6d4170a9353cf61c2356e4100683601535a91e2
+  kg2rag_repository: https://github.com/nju-websoft/KG2RAG
+  kg2rag_commit: 7d626c77b7af30b55aa3f960cde755b9549a0616
+  hichunk_repository: https://github.com/TencentCloudADP/hichunk
+  hichunk_commit: 8d17d18931123bb4ea7b06cd394e4336085c7471
+
+embedding:
+  provider: bailian
+  model_name: bailian
+  api_style: openai
+  batch_size: 10
+  max_workers: 4
+  timeout: 90
+  normalize: true
+  cache_dir: outputs/cache/bailian
+  retry_attempts: 6
+  retry_backoff: 3.0
+
+retrieval:
+  type: hybrid
+  rrf_k: 60
+  fixed_top_k: 50
+  direct_sciunit_top_k: 50
+  element_top_k: 200
+
+unitization:
+  fixed: {method: fixed, chunk_size: 512, overlap_tokens: 0}
+  sciunit:
+    method: sciunit
+    max_unit_tokens: 768
+    max_graph_hops: 2
+    semantic_threshold: 0.0
+    lambda_token: 0.2
+    deduplicate: true
+    preserve_anchor_coverage: true
+    anchor_first: true
+    require_structural_relations: false
+    selection_relation_weight: 0.5
+    selection_element_weight: 2.0
+    relations: {structural: true, cross_reference: true, scientific_semantic: true}
+    weights: {completeness: 1.0, semantic: 0.5, provenance: 0.2, token_cost: 0.2}
+
+methods:
+  fixed_hybrid:
+    context_selection: {method: coverage_mmr, relevance_weight: 0.75, rank_constant: 60}
+  element_hybrid_top50:
+    context_selection: {method: coverage_mmr, relevance_weight: 0.75, rank_constant: 60}
+  element_hybrid_top200:
+    context_selection: {method: coverage_mmr, relevance_weight: 0.75, rank_constant: 60}
+  hierarchical_auto_merge:
+    source_top_k: 200
+    adaptation: native PeerQA section hierarchy plus public HiChunk auto-merge rule
+    official_hichunk_segmenter: false
+  kg2rag_style_k10:
+    seed_top_k: 10
+    max_hops: 1
+    max_candidates: 50
+    expansion_discount: 0.75
+    min_relation_confidence: 0.5
+    excluded_relation_types: [contains]
+    adaptation: deterministic SciUnit scientific graph, not official OpenIE triples
+  kg2rag_style_k50:
+    seed_top_k: 50
+    max_hops: 1
+    max_candidates: 200
+    expansion_discount: 0.75
+    min_relation_confidence: 0.5
+    excluded_relation_types: [contains]
+    adaptation: matched-depth sensitivity using deterministic SciUnit scientific graph
+  direct_sciunit:
+    context_selection: {method: coverage_mmr, relevance_weight: 0.75, rank_constant: 60}
+  sciunit_atomic_coherence:
+    source_top_k: 200
+    expansion_discount: 0.75
+    coherence_weight: 0.05
+    rank_constant: 60
+    containment_fallback: true
+
+evaluation:
+  token_budgets: [512, 1024, 2048, 4096]
+  primary_budget: 2048
+  primary_metric: evidence_recall
+  bootstrap: paired_source_paper_cluster
+  bootstrap_resamples: 20000
+  comparisons:
+    treatment: sciunit_atomic_coherence
+    controls:
+      - fixed_hybrid
+      - element_hybrid_top50
+      - element_hybrid_top200
+      - hierarchical_auto_merge
+      - kg2rag_style_k10
+      - kg2rag_style_k50
+      - direct_sciunit
+  success_gates:
+    external_confirmation_vs_fixed_ci_lower_gt_zero: true
+    superiority_vs_best_strong_baseline_ci_lower_gt_zero: true
+  protocol_notes:
+    - No PeerQA parameter is tuned; all values are frozen from QASPER or public defaults.
+    - The public MTEB PeerQA projection has evidence qrels but no free-form answers.
+    - KG2RAG and HiChunk rows are transparent architecture adaptations, not official end-to-end reproductions.
+
+qa: {enabled: false}

@@ -1,0 +1,37 @@
+cohort,model,budget,arm,queries,official_answer_f1,historical_first_ref_f1
+diagnostic_analysis,deepseek-v4.1-flash,2048,gold_evidence,198,0.5085725773724445,0.3819977533848172
+diagnostic_analysis,deepseek-v4.1-flash,2048,no_context,198,0.05763275369255573,0.052361202665060225
+diagnostic_analysis,deepseek-v4.1-flash,2048,fixed_coverage,198,0.16449554171912523,0.12439432274091365
+diagnostic_analysis,deepseek-v4.1-flash,2048,fixed_ranked,198,0.1690511953343434,0.1232697838595001
+diagnostic_analysis,deepseek-v4.1-flash,2048,lexical_hybrid,198,0.16164440228113194,0.12136022320650013
+diagnostic_analysis,deepseek-v4.1-flash,2048,native_auto_merge,198,0.15918566562546566,0.11660478921425825
+diagnostic_analysis,deepseek-v4.1-flash,2048,sciunit_coverage,198,0.157201347885206,0.11682451511387143
+diagnostic_analysis,deepseek-v4.1-flash,2048,sciunit_ranked,198,0.15729954668328136,0.11666215950245966
+diagnostic_analysis,glm-5.3-flash,2048,gold_evidence,198,0.4538341310174066,0.3537768355810293
+diagnostic_analysis,glm-5.3-flash,2048,no_context,198,0.04892916626533432,0.04851973073800526
+diagnostic_analysis,glm-5.3-flash,2048,fixed_coverage,198,0.14682045630096824,0.11368408020146757
+diagnostic_analysis,glm-5.3-flash,2048,fixed_ranked,198,0.1509053050849758,0.11383746790416265
+diagnostic_analysis,glm-5.3-flash,2048,lexical_hybrid,198,0.15145931621584435,0.1109635058375469
+diagnostic_analysis,glm-5.3-flash,2048,native_auto_merge,198,0.1500577547900438,0.10356953157494646
+diagnostic_analysis,glm-5.3-flash,2048,sciunit_coverage,198,0.14906085347456902,0.1108578785529526
+diagnostic_analysis,glm-5.3-flash,2048,sciunit_ranked,198,0.16031828591104927,0.11646746014064552
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),512,fixed_coverage,1311,0.1278616003654716,0.09770554943650371
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),512,sciunit_coverage,1311,0.1274540187628776,0.09892704229673503
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),1024,fixed_coverage,1311,0.13945857701141595,0.10541585689352558
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),1024,sciunit_coverage,1311,0.13885671479712325,0.10784472095870642
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),2048,fixed_coverage,1310,0.1463422572710671,0.11411289297589082
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),2048,sciunit_coverage,1310,0.1378375116484282,0.10927539471417609
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),4096,fixed_coverage,1309,0.14787104216383765,0.11632160622430844
+historical_paired,deepseek-v4-flash-0731 (historical Bailian),4096,sciunit_coverage,1309,0.14281468499688565,0.1120500652070364
+reader_analysis,deepseek-v4.1-flash,2048,fixed_coverage,1312,0.15545750839156708,0.11986534173042895
+reader_analysis,deepseek-v4.1-flash,2048,fixed_ranked,1312,0.15733702812510145,0.1212575824158501
+reader_analysis,deepseek-v4.1-flash,2048,lexical_hybrid,1312,0.15826795326242774,0.12291530996481409
+reader_analysis,deepseek-v4.1-flash,2048,native_auto_merge,1312,0.1562091290262376,0.12117302181650824
+reader_analysis,deepseek-v4.1-flash,2048,sciunit_coverage,1312,0.1570053390275071,0.12342641460307174
+reader_analysis,deepseek-v4.1-flash,2048,sciunit_ranked,1312,0.15443376111230794,0.12042927024406355
+reader_analysis,glm-5.3-flash,2048,fixed_coverage,1312,0.14216043253564617,0.11494704621340329
+reader_analysis,glm-5.3-flash,2048,fixed_ranked,1312,0.14378833500060836,0.11572875547777654
+reader_analysis,glm-5.3-flash,2048,lexical_hybrid,1312,0.15186978929958017,0.12130353962579711
+reader_analysis,glm-5.3-flash,2048,native_auto_merge,1312,0.14952748372167526,0.11793038215536467
+reader_analysis,glm-5.3-flash,2048,sciunit_coverage,1312,0.1475392877293856,0.11731198093874629
+reader_analysis,glm-5.3-flash,2048,sciunit_ranked,1312,0.14713419638498185,0.11477044809907534

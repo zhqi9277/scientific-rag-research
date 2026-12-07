@@ -1,0 +1,48 @@
+{
+  "source_sha256": {
+    "data/raw/qasper/validation.json": "2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93",
+    "outputs/runs/paper1_hybrid_coverage_mmr/index/dense/units.json": "84a7f8d9978a44106b15137ef369a0ba04af8e8abbd59e30a5e40ee3423ee0b0",
+    "outputs/runs/paper1_hybrid_coverage_mmr/predictions.jsonl": "486c197b09bc7c9b60d5e586bc8fd53eed29fbf767562f92705a96b1e7cadae7",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/index/dense/units.json": "e95bdd157924f7b1f011080b9e75778d71d4d1f949113f581fcf898769556775",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/predictions.jsonl": "13e2018472277ea0a51309ad0ba73672278be3d92fe8f0f6f5b709ad7a6cfc2e",
+    "data/raw/qasper/test.json": "6e29ad410e6e39aa1936017fb965b30a20eb2e7751997f55b97c9d281aa884e5",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/index/dense/units.json": "971cf66d1316778ef70cf3a50dd8aa31a264665d0147e7ba666175cc4a36d801",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/predictions.jsonl": "26a5f63243dcb8b45277e86639764ff6ddeb2eb973f92b1de3183bfebdd1d317",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/index/dense/units.json": "b79da3111e67a84164c84e7aacfb6c2e69f30751a8641b91af3160032fd343a5",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/predictions.jsonl": "c34082be9ae7a449a5017b5ba75af78f13e8d63b84ede9120200295517551d15",
+    "outputs/runs/paper1_final_test_fixed_dense_retrieval/index/units.json": "971cf66d1316778ef70cf3a50dd8aa31a264665d0147e7ba666175cc4a36d801",
+    "outputs/runs/paper1_final_test_fixed_dense_retrieval/predictions.jsonl": "3b44e8852c6d2c7052cae8d193e43bae991c7268ab707b383c635ea49622ba39",
+    "outputs/runs/paper1_final_test_parent_child_hybrid_retrieval/index/dense/units.json": "f9fb7e7746f2ecf5d004f5fd809bff17b49781f100a45239868cd426898d4bef",
+    "outputs/runs/paper1_final_test_parent_child_hybrid_retrieval/predictions.jsonl": "5c854d3ec229ef77d7aedd1186ec37e116bc2ca030cd8b13585f15eea6fcdf8a",
+    "outputs/runs/paper1_final_test_section_hybrid_retrieval/index/dense/units.json": "5baad249dc20e1bd948359b5cabb41a22054f0ccc7f3a560cde110e1c8293549",
+    "outputs/runs/paper1_final_test_section_hybrid_retrieval/predictions.jsonl": "e521aa7dd80780c82f947729079e44b731507af9e8217be48f05768d35540b18",
+    "outputs/runs/paper1_final_test_semantic_hybrid_retrieval/index/dense/units.json": "7687c2620df9ffc8f76eed773d29b6d6d46aaf9094e57e7f26583192bca13993",
+    "outputs/runs/paper1_final_test_semantic_hybrid_retrieval/predictions.jsonl": "e32a788a7299ad813c5765ec003aa845c98b645f07d92ee535acf59e2e62f6ec",
+    "outputs/runs/paper1_final_test_hierarchical_auto_merge_retrieval/index/dense/units.json": "220083a2a7b49548bbfe4b54622860a2d34dde42a07f58d3f82ae850751b9f67",
+    "outputs/runs/paper1_final_test_hierarchical_auto_merge_retrieval/predictions.jsonl": "80dacbb36ab2d10182275ddcc0f1bbc4304a358be7679cc73eac50889dc4c4ce"
+  },
+  "unit_payloads_verified_against_source_tokens": 97759,
+  "unit_element_memberships": 392035,
+  "partial_fixed_or_parent_unit_element_memberships": 30090,
+  "legacy_frozen_query_metrics_reproduced": 41272,
+  "span_alignment": [
+    {
+      "split": "validation",
+      "mapped_queries": 840,
+      "raw_highlighted_spans": 2026,
+      "exact_unique_aligned_spans": 1684,
+      "complete_span_queries": 602
+    },
+    {
+      "split": "test",
+      "mapped_queries": 1234,
+      "raw_highlighted_spans": 4000,
+      "exact_unique_aligned_spans": 3322,
+      "complete_span_queries": 792
+    }
+  ],
+  "provider_calls": 0,
+  "metrics": "legacy any-touched element IDs versus mean source-token fraction and fully delivered source elements; highlighted spans use complete-exact-alignment query subsets only",
+  "strict_full_element_is_not_required_for_semantic_answering": true,
+  "original_results_replaced": false
+}

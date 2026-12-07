@@ -1,0 +1,36 @@
+PUBLIC BENCHMARK DOWNLOADS -- 7 December 2026
+
+QASPER v0.3
+https://huggingface.co/datasets/allenai/qasper
+Original train/dev: https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz
+Original test/evaluator: https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-test-and-evaluator-v0.3.tgz
+Use the original dev as validation. The pinned v0.3 archive is the study input;
+the dataset card's current loader is not required for reading the original JSON.
+
+PeerQA -- MTEB retrieval projection
+https://huggingface.co/datasets/mteb/PeerQA
+Use the recorded MTEB corpus, queries and qrels with the study preparation script.
+The study's selected population is specified in the manuscript; it is not a claim
+to evaluate every record now displayed on the upstream dataset card.
+
+LitQA2 -- public LAB-Bench questions
+https://github.com/Future-House/LAB-Bench/tree/main/LitQA2
+Questions: https://raw.githubusercontent.com/Future-House/LAB-Bench/main/LitQA2/litqa-v2-public.jsonl
+Study split source: https://github.com/Future-House/paper-qa/blob/main/docs/2024-10-16_litqa2-splits.json5
+The study used 31 source-mappable questions among the 40 official eval IDs.
+Individual article access URLs and archived source hashes are in the core code
+archive at data/litqa2_source_manifest.json; obtain article text from its source.
+
+PREPARATION AND IDENTITY
+Extract 01_core_code_rc4.zip and follow data/README.md. All Python commands use
+the existing conda llm-agent environment. The code includes prepare_qasper,
+prepare_peerqa, prepare_litqa2 and prepare_litqa2_corpus entry points.
+Recorded input hashes are also copied here as input_checksums.sha256.
+Upstream main branches and article availability may change. A successful download
+does not establish identity with historical inputs: compare the recorded hashes.
+The study selection, mapping rules and exclusions remain those in the manuscript.
+
+Public benchmark originals are obtained upstream. This submission does not
+redistribute the full benchmark datasets, source-paper corpus, vector indexes,
+embedding cache or raw provider request/response archives. The supplied small
+study-derived records and reviewer workbook document this study's own results.

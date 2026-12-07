@@ -1,0 +1,42 @@
+[
+  {
+    "split": "validation",
+    "representation": "fixed",
+    "queries": 840,
+    "cached_query_vectors": 840,
+    "missing_query_ids": [],
+    "provider_calls": 0,
+    "cache_read_only": true,
+    "all_k50_rankings_match_frozen": true
+  },
+  {
+    "split": "validation",
+    "representation": "sciunit",
+    "queries": 840,
+    "cached_query_vectors": 840,
+    "missing_query_ids": [],
+    "provider_calls": 0,
+    "cache_read_only": true,
+    "all_k50_rankings_match_frozen": true
+  },
+  {
+    "split": "test",
+    "representation": "fixed",
+    "queries": 1234,
+    "cached_query_vectors": 1234,
+    "missing_query_ids": [],
+    "provider_calls": 0,
+    "cache_read_only": true,
+    "all_k50_rankings_match_frozen": true
+  },
+  {
+    "split": "test",
+    "representation": "sciunit",
+    "queries": 1234,
+    "cached_query_vectors": 1234,
+    "missing_query_ids": [],
+    "provider_calls": 0,
+    "cache_read_only": true,
+    "all_k50_rankings_match_frozen": true
+  }
+]

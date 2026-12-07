@@ -1,0 +1,11 @@
+{
+  "unique_requests_checked": 13574,
+  "request_model_hash_status_checks": true,
+  "all_finish_stop": 13574,
+  "unique_format_flags_retained": 395,
+  "query_scores_checked": 16540,
+  "aggregate_metric_cells_recomputed": 80,
+  "contrast_points_recomputed": 44,
+  "human_semantic_reviews_completed": 0,
+  "new_provider_calls": 0
+}

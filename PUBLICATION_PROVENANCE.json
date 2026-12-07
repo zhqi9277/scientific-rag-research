@@ -1,0 +1,48 @@
+{
+  "public_repository": "https://github.com/zhqi9277/scientific-rag-research",
+  "prepared_date": "2026-12-07",
+  "core_implementation_version": "0.1.0-rc.4",
+  "source_archives": [
+    {
+      "archive": "01_core_code_rc4.zip",
+      "sha256": "3dcfc830645a73b2632743d11b2c8f90543782c1e2e56a4993d5aa6948b1eac6",
+      "extracted_prefix": "scientific-rag-evidence-assembly/",
+      "target": ".",
+      "files": 172
+    },
+    {
+      "archive": "02_supplement_code_numeric.zip",
+      "sha256": "dfd19518df29f88cde1168a3190ce039eb143ce0d6bfcf0398951f603ff66b84",
+      "extracted_prefix": "supplement-v1/",
+      "target": "companions/supplemental",
+      "files": 63
+    },
+    {
+      "archive": "03_validity_code_numeric.zip",
+      "sha256": "3e0ff357354b03dd6bca12e76cfda56564457d746fcdd4ee72ccaf94502819f1",
+      "extracted_prefix": "outputs/paper1_validity_checks_20261206_v1/",
+      "target": "companions/validity",
+      "files": 18
+    }
+  ],
+  "numeric_data_changed": false,
+  "frozen_study_files_modified": false,
+  "metadata_updates": [
+    "repository README and CFF URL",
+    "current human-review scope",
+    "public-data links",
+    "standalone numeric validity replay"
+  ],
+  "not_included": [
+    "raw benchmark datasets",
+    "original source payloads",
+    "raw provider responses",
+    "confidential review packets/workbooks",
+    "credentials",
+    "embedding caches",
+    "vector indexes",
+    "incomplete length/overlap controls"
+  ],
+  "persistent_archive_doi": null,
+  "code_licence": "not specified"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "split": "validation",
+    "queries": 840,
+    "dimension": 1024,
+    "sha256": "eabf34299b9b87e0565b20c9b1c63b172d2d13fb01bc2bfef86099da72462b30",
+    "same_query_vectors_both_representations": true,
+    "new_provider_calls": 0,
+    "source_sqlite_opened_readonly": true
+  },
+  {
+    "split": "test",
+    "queries": 1234,
+    "dimension": 1024,
+    "sha256": "45580d3fb1fe656097ab5ed221613137084ffc8ed35b2800397041ad05d034a3",
+    "same_query_vectors_both_representations": true,
+    "new_provider_calls": 0,
+    "source_sqlite_opened_readonly": true
+  }
+]

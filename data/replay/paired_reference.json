@@ -1,0 +1,200 @@
+{
+  "QASPER test QA: SciUnit − Fixed": {
+    "512": {
+      "answer_f1": {
+        "ci95_lower": -0.005603401083990906,
+        "ci95_upper": 0.00788428316579183,
+        "cluster_count": 411,
+        "mean": 0.0012214928602313291,
+        "query_count": 1311
+      },
+      "citation_f1": {
+        "ci95_lower": 0.015422868773896363,
+        "ci95_upper": 0.0313279675884297,
+        "cluster_count": 402,
+        "mean": 0.023395740661640494,
+        "query_count": 1233
+      },
+      "evidence_recall": {
+        "ci95_lower": 0.0004931003083668569,
+        "ci95_upper": 0.03561226201313011,
+        "cluster_count": 402,
+        "mean": 0.018181613542229424,
+        "query_count": 1234
+      }
+    },
+    "1024": {
+      "answer_f1": {
+        "ci95_lower": -0.0037159843304989193,
+        "ci95_upper": 0.008615837586335275,
+        "cluster_count": 411,
+        "mean": 0.0024288640651808587,
+        "query_count": 1311
+      },
+      "citation_f1": {
+        "ci95_lower": 0.021574935862709387,
+        "ci95_upper": 0.03700892445217219,
+        "cluster_count": 402,
+        "mean": 0.029123092820763564,
+        "query_count": 1233
+      },
+      "evidence_recall": {
+        "ci95_lower": 0.018698409648284172,
+        "ci95_upper": 0.056236638718916404,
+        "cluster_count": 402,
+        "mean": 0.03742551118969271,
+        "query_count": 1234
+      }
+    },
+    "2048": {
+      "answer_f1": {
+        "ci95_lower": -0.010602796117535784,
+        "ci95_upper": 0.0008585978379281005,
+        "cluster_count": 411,
+        "mean": -0.004837498261714737,
+        "query_count": 1310
+      },
+      "citation_f1": {
+        "ci95_lower": 0.018998436932477627,
+        "ci95_upper": 0.03335041865540134,
+        "cluster_count": 401,
+        "mean": 0.026010692482787503,
+        "query_count": 1232
+      },
+      "evidence_recall": {
+        "ci95_lower": 0.017396382143155836,
+        "ci95_upper": 0.05713097076374726,
+        "cluster_count": 402,
+        "mean": 0.037150007834772826,
+        "query_count": 1234
+      }
+    },
+    "4096": {
+      "answer_f1": {
+        "ci95_lower": -0.009131250802630164,
+        "ci95_upper": 0.0005107537850715682,
+        "cluster_count": 411,
+        "mean": -0.004271541017272038,
+        "query_count": 1309
+      },
+      "citation_f1": {
+        "ci95_lower": 0.019766801725554076,
+        "ci95_upper": 0.03238344729986897,
+        "cluster_count": 401,
+        "mean": 0.025894919092108337,
+        "query_count": 1231
+      },
+      "evidence_recall": {
+        "ci95_lower": 0.0101347569278079,
+        "ci95_upper": 0.04491317320204497,
+        "cluster_count": 402,
+        "mean": 0.02751747622087979,
+        "query_count": 1234
+      }
+    }
+  },
+  "PeerQA: Atomic − Fixed": {
+    "512": {
+      "evidence_recall": {
+        "ci95_lower": 0.0001063138287896467,
+        "ci95_upper": 0.18099849976412472,
+        "cluster_count": 70,
+        "mean": 0.08905793960941019,
+        "query_count": 136
+      }
+    },
+    "1024": {
+      "evidence_recall": {
+        "ci95_lower": -0.06002745101319857,
+        "ci95_upper": 0.12696794114366577,
+        "cluster_count": 70,
+        "mean": 0.03085523545082368,
+        "query_count": 136
+      }
+    },
+    "2048": {
+      "evidence_recall": {
+        "ci95_lower": -0.13561983332571567,
+        "ci95_upper": 0.029118251265102767,
+        "cluster_count": 70,
+        "mean": -0.05615077324636149,
+        "query_count": 136
+      }
+    },
+    "4096": {
+      "evidence_recall": {
+        "ci95_lower": -0.16334353233140547,
+        "ci95_upper": -0.024413082063242785,
+        "cluster_count": 70,
+        "mean": -0.0948623068108362,
+        "query_count": 136
+      }
+    }
+  },
+  "LitQA2: SciUnit − Fixed": {
+    "512": {
+      "evidence_recall": {
+        "ci95_lower": -0.5483870967741935,
+        "ci95_upper": -0.12096774193548387,
+        "cluster_count": 31,
+        "mean": -0.3387096774193548,
+        "query_count": 31
+      },
+      "mc_accuracy": {
+        "ci95_lower": -0.45161290322580644,
+        "ci95_upper": 0.0,
+        "cluster_count": 31,
+        "mean": -0.22580645161290322,
+        "query_count": 31
+      }
+    },
+    "1024": {
+      "evidence_recall": {
+        "ci95_lower": -0.30913978494623656,
+        "ci95_upper": 0.0,
+        "cluster_count": 31,
+        "mean": -0.15053763440860216,
+        "query_count": 31
+      },
+      "mc_accuracy": {
+        "ci95_lower": -0.12903225806451613,
+        "ci95_upper": 0.12903225806451613,
+        "cluster_count": 31,
+        "mean": 0.0,
+        "query_count": 31
+      }
+    },
+    "2048": {
+      "evidence_recall": {
+        "ci95_lower": -0.239247311827957,
+        "ci95_upper": -0.016129032258064516,
+        "cluster_count": 31,
+        "mean": -0.11827956989247312,
+        "query_count": 31
+      },
+      "mc_accuracy": {
+        "ci95_lower": -0.06451612903225806,
+        "ci95_upper": 0.1935483870967742,
+        "cluster_count": 31,
+        "mean": 0.06451612903225806,
+        "query_count": 31
+      }
+    },
+    "4096": {
+      "evidence_recall": {
+        "ci95_lower": -0.22043010752688175,
+        "ci95_upper": 0.056451612903225805,
+        "cluster_count": 31,
+        "mean": -0.07795698924731184,
+        "query_count": 31
+      },
+      "mc_accuracy": {
+        "ci95_lower": -0.06451612903225806,
+        "ci95_upper": 0.12903225806451613,
+        "cluster_count": 31,
+        "mean": 0.03225806451612903,
+        "query_count": 31
+      }
+    }
+  }
+}

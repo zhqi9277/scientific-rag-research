@@ -1,0 +1,36 @@
+{
+  "query_ids": [
+    "1905.08392:q2",
+    "1911.09753:q3",
+    "2002.04326:q1",
+    "1803.07828:q2",
+    "1911.04873:q0",
+    "1908.08788:q2",
+    "1703.10152:q5",
+    "1910.09942:q1",
+    "1909.06708:q1",
+    "1703.10152:q4",
+    "2003.08769:q0",
+    "2001.05540:q0"
+  ],
+  "arms": [
+    "fixed_coverage",
+    "sciunit_coverage",
+    "lexical_hybrid",
+    "native_auto_merge"
+  ],
+  "models": [
+    "deepseek-v4.1-flash",
+    "glm-5.3-flash"
+  ],
+  "planned_answer_records": 96,
+  "selection": "first twelve preselected diagnostic IDs; no answer scores inspected",
+  "human_records_completed": 0,
+  "fields": [
+    "reviewer_id",
+    "answer_correctness",
+    "citation_support",
+    "rationale"
+  ],
+  "blinding": "explicit method and model names hidden from review packets; private key retained"
+}

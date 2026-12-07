@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "environment": "existing conda llm-agent",
+  "unit_tests": {
+    "passed": 90
+  },
+  "core_replay": {
+    "factorial_cells": 96,
+    "factorial_contrasts": 128,
+    "paired_outcome_contrasts": 24
+  },
+  "supplemental_replay": {
+    "reader_aggregate_cells": 80,
+    "reader_contrasts_with_intervals": 44,
+    "actual_depth_aggregate_cells": 640,
+    "peerqa_cells": 32
+  },
+  "validity_numeric_replay": {
+    "official_answer_cohort_arm_cells": 36,
+    "source_coverage_cells": 260,
+    "official_scorer_byte_identity_verified": true
+  },
+  "archive_scientific_and_numeric_files_verified_byte_identical": 247,
+  "new_provider_calls": 0,
+  "scope": "Saved numeric verification and implementation tests; no fresh model inference, human-label validation or historical cost rerun."
+}

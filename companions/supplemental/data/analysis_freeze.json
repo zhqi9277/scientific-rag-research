@@ -1,0 +1,7 @@
+{
+  "frozen_utc": "2026-12-05T05:42:48.178752+00:00",
+  "scoring_script_sha256": "cedcb710b91e21ee0b6de8d782b3f2d7170a228c1a9c87f6330e64d1770d638d",
+  "new_answer_scores_inspected": false,
+  "pilot_review_scope": "transport, format, returned model, stop reasons only",
+  "primary_and_secondary_metrics": "as reader_protocol.json; no changes based on outcomes"
+}

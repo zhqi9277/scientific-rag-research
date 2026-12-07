@@ -1,0 +1,14 @@
+# Frozen final QASPER test retrieval control. Same representation/retrieval/
+# selector as the QA test config; generation is disabled for an auditable
+# provider-independent retrieval endpoint.
+experiment: {name: paper1_final_test_hybrid_retrieval, stage: final-test, seed: 42}
+dataset: {name: qasper, split: test}
+unitization: {method: fixed, chunk_size: 512, overlap_tokens: 0}
+embedding: {provider: bailian, model_name: bailian, api_style: openai, batch_size: 16, max_workers: 4, timeout: 90, normalize: true, cache_dir: outputs/cache/bailian, retry_attempts: 6, retry_backoff: 3.0}
+retrieval: {type: hybrid, top_k: 50}
+evaluation:
+  answerable_only: true
+  max_queries: 0
+  token_budgets: [512, 1024, 2048, 4096]
+  context_selection: {method: coverage_mmr, relevance_weight: 0.75}
+qa: {enabled: false}

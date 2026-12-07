@@ -1,0 +1,40 @@
+{
+  "rows": 64,
+  "ks": [
+    5,
+    10,
+    20,
+    30,
+    40,
+    50,
+    100,
+    200
+  ],
+  "budgets": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "cached_embeddings_only": true,
+  "provider_calls": 0,
+  "frozen_sources_sha256": {
+    "outputs/runs/paper1_hybrid_coverage_mmr/index/dense/units.json": "84a7f8d9978a44106b15137ef369a0ba04af8e8abbd59e30a5e40ee3423ee0b0",
+    "outputs/runs/paper1_hybrid_coverage_mmr/index/dense/vectors.npy": "70376f6f62305a71013fcecc720acdbf2751b548689f0040ec67ebf0710b9bc0",
+    "outputs/runs/paper1_hybrid_coverage_mmr/index/bm25/bm25.json": "35427b6babc586aee2fa83706a005ff25c673f193579820d7827905f3f5b8cc4",
+    "outputs/runs/paper1_hybrid_coverage_mmr/predictions.jsonl": "486c197b09bc7c9b60d5e586bc8fd53eed29fbf767562f92705a96b1e7cadae7",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/index/dense/units.json": "e95bdd157924f7b1f011080b9e75778d71d4d1f949113f581fcf898769556775",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/index/dense/vectors.npy": "f67acbf3200561a0078968a54aaf0420f6eda5a1ec8506f46dd7393b59e8c833",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/index/bm25/bm25.json": "dc4d40a73f33bc6c1e020a82687ce069390d90b99cb3edf1927e35aa177f143b",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/predictions.jsonl": "13e2018472277ea0a51309ad0ba73672278be3d92fe8f0f6f5b709ad7a6cfc2e",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/index/dense/units.json": "971cf66d1316778ef70cf3a50dd8aa31a264665d0147e7ba666175cc4a36d801",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/index/dense/vectors.npy": "6d25516b38f9eb3927eb801ee81628409a721183cc73c66e9bcef0fadb11afbb",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/index/bm25/bm25.json": "32333a04f71ea4f13dcb5f5f1b64c0741019b279125a54ab4088fa3be8b8ab67",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/predictions.jsonl": "26a5f63243dcb8b45277e86639764ff6ddeb2eb973f92b1de3183bfebdd1d317",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/index/dense/units.json": "b79da3111e67a84164c84e7aacfb6c2e69f30751a8641b91af3160032fd343a5",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/index/dense/vectors.npy": "eb47f68eb90b3532675f8f56398f4b9aea57cad9a5a62c875ae1a8bfcfa8df0b",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/index/bm25/bm25.json": "1f76d7438ce7bfda0c3b70db587a220268775f78d2d007879f44f99096bb079b",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/predictions.jsonl": "c34082be9ae7a449a5017b5ba75af78f13e8d63b84ede9120200295517551d15"
+  },
+  "ranking_protocol": "Each K changes dense and sparse candidate depths before RRF; shared sparse score computation is not a per-K runtime benchmark"
+}

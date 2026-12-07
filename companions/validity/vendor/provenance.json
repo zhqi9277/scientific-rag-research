@@ -1,0 +1,9 @@
+{
+  "repository": "allenai/qasper-led-baseline",
+  "commit": "afd0fb96bf78ce8cd8157639c6f6a6995e4f9089",
+  "path": "scripts/evaluator.py",
+  "github_blob_sha1": "daa0e48d32c55e6cd23d21e0d6254a35bc359ae4",
+  "local_sha256": "781aba7cd8e524bef4f0a1b4bf3504e5b02cb1d8d5bf32a8f0a89dfa83e86bfe",
+  "initial_run_source_sha256": "9f201473b70ebcd605cdb4c7827913a1bcd2d675f022f5d81dc1174d2034f4df",
+  "change_if_any": "removed only a transport-added trailing newline; function code unchanged"
+}

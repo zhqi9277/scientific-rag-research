@@ -1,0 +1,26 @@
+experiment:
+  name: paper1_e0_smoke
+  stage: development
+  seed: 42
+  deterministic: true
+dataset:
+  name: qasper
+  split: validation
+unitization:
+  method: fixed
+  chunk_size: 512
+  overlap_tokens: 0
+  relations:
+    structural: true
+    cross_reference: true
+    scientific_semantic: true
+embedding:
+  model_name: hash-embedder
+  dimension: 256
+retrieval:
+  type: dense
+  top_k: 50
+evaluation:
+  answerable_only: true
+  token_budgets: [512, 1024, 2048, 4096]
+  metrics: [evidence_recall, evidence_precision, mrr, ndcg, rcr, ces]

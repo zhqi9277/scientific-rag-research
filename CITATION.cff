@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite the associated study."
+title: "When Does Structured Evidence Assembly Help Scientific RAG? Representation–Packing Interactions under Matched Context Budgets"
+type: software
+version: 0.1.0-rc.4
+authors:
+  - family-names: Lan
+    given-names: Quanxiang
+    orcid: https://orcid.org/0009-0007-2778-0982
+    email: lanquanxiang@pzhu.edu.cn
+    affiliation: "School of Mathematics and Computer Science, Panzhihua University, Panzhihua, Sichuan, 617000, China"
+  - family-names: Zhang
+    given-names: Qi
+    orcid: https://orcid.org/0009-0000-6360-1493
+  - family-names: Liu
+    given-names: Xucheng
+  - family-names: Wang
+    given-names: Huan
+    orcid: https://orcid.org/0009-0004-3035-1693
+  - family-names: Jiang
+    given-names: Changbo
+  - family-names: Wang
+    given-names: Zixuan
+  - family-names: Liu
+    given-names: Jiguang
+  - family-names: Cheng
+    given-names: Jiangke
+    orcid: https://orcid.org/0000-0002-9106-5744
+repository-code: https://github.com/zhqi9277/scientific-rag-research

@@ -1,0 +1,58 @@
+{
+  "description": "Checksums of frozen study inputs used to derive the replay package.",
+  "projection_script": "scripts/prepare_release_data.py",
+  "sources": [
+    {
+      "archive_path": "outputs/runs/paper1_hybrid_coverage_mmr/predictions.jsonl",
+      "sha256": "486c197b09bc7c9b60d5e586bc8fd53eed29fbf767562f92705a96b1e7cadae7"
+    },
+    {
+      "archive_path": "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/predictions.jsonl",
+      "sha256": "13e2018472277ea0a51309ad0ba73672278be3d92fe8f0f6f5b709ad7a6cfc2e"
+    },
+    {
+      "archive_path": "outputs/runs/paper1_final_test_hybrid_retrieval/predictions.jsonl",
+      "sha256": "26a5f63243dcb8b45277e86639764ff6ddeb2eb973f92b1de3183bfebdd1d317"
+    },
+    {
+      "archive_path": "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/predictions.jsonl",
+      "sha256": "c34082be9ae7a449a5017b5ba75af78f13e8d63b84ede9120200295517551d15"
+    },
+    {
+      "archive_path": "outputs/runs/paper1_qa_litqa2_fixed_hybrid_attribution/predictions.jsonl",
+      "sha256": "23111f7ba1e0633cf4f4822106ffc3b462e733b9c719c632a3c1e44e048637e6"
+    },
+    {
+      "archive_path": "outputs/runs/paper1_qa_litqa2_sciunit_hybrid_attribution/predictions.jsonl",
+      "sha256": "0e25788ac7d3cbf60a33655598dd604e518e28c4dca9b5b4ef1bc629cdc9572b"
+    },
+    {
+      "archive_path": "outputs/runs_recovery/paper1_qa_final_test_hybrid_attribution/predictions.jsonl",
+      "sha256": "c04baac69369e7609835c6de89323f03359b3d16d80a798a33358a8c71630cb8"
+    },
+    {
+      "archive_path": "outputs/runs_recovery2/paper1_qa_final_test_sciunit_hybrid_attribution/predictions.jsonl",
+      "sha256": "7cf04cccfbcce8544a32d1463b8285bf4ddb6dbea58abbaa79ee9b5db2a8cad1"
+    },
+    {
+      "archive_path": "outputs/metrics/paper1_qasper_mapping_decisions.jsonl",
+      "sha256": "d36f54c17095c4fc8009abe357b1fa9790d2c238113b508ca8887a1792323bc7"
+    },
+    {
+      "archive_path": "outputs/metrics/paper1_qasper_robustness_extension.json",
+      "sha256": "3197721399d1906660876a6d0078081cf1cd63e72470b1baf532fb1b424a7fcf"
+    },
+    {
+      "archive_path": "outputs/metrics/paper1_empirical_tradeoffs.json",
+      "sha256": "7e4668d17d32b037d4dffbdfc8de93efe5f4780fba2253dfa254eabcf1421d77"
+    },
+    {
+      "archive_path": "outputs/metrics/paper1_peerqa_external_strong_baselines_queries.jsonl",
+      "sha256": "5d4864774b511b5bfb3c9799099fe99569000b932d60baf236a6c0d577bfb578"
+    },
+    {
+      "archive_path": "data/raw/qasper/test.json",
+      "sha256": "6e29ad410e6e39aa1936017fb965b30a20eb2e7751997f55b97c9d281aa884e5"
+    }
+  ]
+}

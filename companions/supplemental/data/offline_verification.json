@@ -1,0 +1,10 @@
+{
+  "frozen_file_hashes_checked": 25,
+  "depth_aggregate_cells_recomputed": 640,
+  "lambda_budget_rows": 208,
+  "actual_depth_rows": 64,
+  "k50_agrees_across_independent_replays": true,
+  "lambda_one_interaction_zero": true,
+  "new_provider_calls": 0,
+  "paired_incremental_depth_contrasts": 32
+}

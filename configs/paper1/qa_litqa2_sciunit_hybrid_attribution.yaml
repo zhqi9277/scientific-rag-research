@@ -1,0 +1,40 @@
+# Frozen LitQA2 external end-to-end SciUnit treatment.
+experiment: {name: paper1_qa_litqa2_sciunit_hybrid_attribution, stage: external-confirmation, seed: 42}
+dataset: {name: litqa2, split: validation}
+unitization:
+  method: sciunit
+  max_unit_tokens: 768
+  max_graph_hops: 2
+  semantic_threshold: 0.0
+  lambda_token: 0.2
+  deduplicate: true
+  preserve_anchor_coverage: true
+  anchor_first: true
+  require_structural_relations: false
+  selection_relation_weight: 0.5
+  selection_element_weight: 2.0
+  relations: {structural: true, cross_reference: true, scientific_semantic: true}
+  weights: {completeness: 1.0, semantic: 0.5, provenance: 0.2, token_cost: 0.2}
+embedding: {provider: bailian, model_name: bailian, api_style: openai, batch_size: 10, max_workers: 4, timeout: 90, normalize: true, cache_dir: outputs/cache/bailian, retry_attempts: 6, retry_backoff: 3.0}
+retrieval: {type: hybrid, top_k: 50}
+evaluation:
+  answerable_only: true
+  query_manifest: data/raw/litqa2/litqa2-eval-evaluable-manifest.json
+  query_manifest_partition: holdout
+  token_budgets: [512, 1024, 2048, 4096]
+  primary_budget: 2048
+  primary_metric: mc_accuracy
+  context_selection: {method: coverage_mmr, relevance_weight: 0.75}
+qa:
+  enabled: true
+  provider: bailian
+  max_workers: 2
+  max_new_tokens: 256
+  temperature: 0.0
+  enable_thinking: false
+  system_prompt: "Answer the multiple-choice question using only the supplied scientific evidence. Return exactly two fields: Answer: <one option letter> and Citations: [E1, E2]. Cite only evidence-block labels that support the answer; if the evidence is insufficient, still choose the best-supported option and use Citations: []. Do not include reasoning or meta-commentary."
+  attribution: {enabled: true}
+  timeout: 90
+  cache_dir: outputs/cache/bailian_qa_litqa2_sciunit
+  retry_attempts: 6
+  retry_backoff: 2.0

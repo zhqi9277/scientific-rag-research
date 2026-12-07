@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scientific-rag-research"
+version = "0.1.0rc4"
+description = "Matched-budget empirical evaluation of evidence assembly in scientific RAG"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "PyYAML>=6.0",
+  "pydantic>=2.7",
+  "scikit-learn>=1.4",
+  "scipy>=1.12",
+  "networkx>=3.2",
+]
+
+[project.optional-dependencies]
+retrieval = ["rank-bm25>=0.2.2", "faiss-cpu>=1.8.0"]
+hf = ["torch>=2.2", "transformers>=4.45", "sentence-transformers>=3.0", "datasets>=2.20"]
+annotation = ["python-dotenv>=1.0"]
+dev = ["pytest>=8.0", "ruff>=0.6", "mypy>=1.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501", "E702", "B008", "B009", "B905"]
+
+[tool.mypy]
+python_version = "3.11"
+files = ["src"]
+ignore_missing_imports = true
+check_untyped_defs = true

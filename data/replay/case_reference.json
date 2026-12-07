@@ -1,0 +1,169 @@
+{
+  "budget": 2048,
+  "candidate_k": 50,
+  "weight": 0.75,
+  "selection": "Post-hoc illustrative questions with one or two paragraph-level gold elements.",
+  "source_test_sha256": "6e29ad410e6e39aa1936017fb965b30a20eb2e7751997f55b97c9d281aa884e5",
+  "cases": {
+    "2004.03090:q1": {
+      "gold_elements": [
+        {
+          "code": 0,
+          "source_element_id": "2004.03090:p:0:2",
+          "section_heading": "Introduction",
+          "paragraph_index": 2
+        },
+        {
+          "code": 1,
+          "source_element_id": "2004.03090:p:4:0",
+          "section_heading": "Tasks and Experiments",
+          "paragraph_index": 0
+        }
+      ],
+      "archived_qa_scores": {
+        "answer_f1": {
+          "fixed": 0.6399999999999999,
+          "sciunit": 0.4137931034482759
+        },
+        "citation_f1": {
+          "fixed": 0.1818181818181818,
+          "sciunit": 0.2857142857142857
+        },
+        "evidence_recall": {
+          "fixed": 0.5,
+          "sciunit": 1.0
+        }
+      },
+      "gold_unit_ranks": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        13
+      ],
+      "ranked": {
+        "ranks": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          30
+        ],
+        "tokens": 2038,
+        "gold_hits": 1,
+        "prefix_tokens": [
+          599,
+          972,
+          1587,
+          1607,
+          1997,
+          2038
+        ]
+      },
+      "coverage": {
+        "ranks": [
+          1,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          16,
+          20,
+          30
+        ],
+        "tokens": 2041,
+        "gold_hits": 2,
+        "prefix_tokens": [
+          599,
+          1080,
+          1100,
+          1179,
+          1235,
+          1441,
+          1718,
+          1939,
+          2000,
+          2041
+        ]
+      }
+    },
+    "1911.06815:q2": {
+      "gold_elements": [
+        {
+          "code": 0,
+          "source_element_id": "1911.06815:p:1:0",
+          "section_heading": "Corpus Annotated with Propaganda Techniques",
+          "paragraph_index": 0
+        }
+      ],
+      "archived_qa_scores": {
+        "answer_f1": {
+          "fixed": 0.16,
+          "sciunit": 0.05714285714285715
+        },
+        "citation_f1": {
+          "fixed": 0.2222222222222222,
+          "sciunit": 0.0
+        },
+        "evidence_recall": {
+          "fixed": 1.0,
+          "sciunit": 0.0
+        }
+      },
+      "gold_unit_ranks": [
+        5,
+        8,
+        9,
+        12
+      ],
+      "ranked": {
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          29,
+          33
+        ],
+        "tokens": 2036,
+        "gold_hits": 1,
+        "prefix_tokens": [
+          348,
+          434,
+          856,
+          1566,
+          1984,
+          2004,
+          2036
+        ]
+      },
+      "coverage": {
+        "ranks": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          14,
+          29
+        ],
+        "tokens": 2026,
+        "gold_hits": 0,
+        "prefix_tokens": [
+          348,
+          434,
+          856,
+          1566,
+          1732,
+          2006,
+          2026
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Post-freeze HiChunk-style architecture adaptation over QASPER's native section
+# hierarchy. It is not the official learned HiChunk segmenter and must be named
+# "native-hierarchy Auto-Merge adaptation" in the paper.
+experiment: {name: paper1_final_test_hierarchical_auto_merge_retrieval, stage: final-test, seed: 42}
+dataset: {name: qasper, split: test}
+unitization: {method: element}
+embedding: {provider: bailian, model_name: bailian, api_style: openai, batch_size: 16, max_workers: 4, timeout: 90, normalize: true, cache_dir: outputs/cache/bailian, retry_attempts: 6, retry_backoff: 3.0}
+retrieval: {type: hybrid, top_k: 200}
+evaluation:
+  answerable_only: true
+  max_queries: 0
+  token_budgets: [512, 1024, 2048, 4096]
+  context_selection: {method: hierarchical_auto_merge}
+qa: {enabled: false}

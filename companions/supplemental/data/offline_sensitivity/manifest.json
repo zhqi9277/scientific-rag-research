@@ -1,0 +1,23 @@
+{
+  "rows": 208,
+  "settings_per_budget_split": 26,
+  "all_four_budgets": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "frozen_query_metric_checks": 33184,
+  "source_sha256": {
+    "data/raw/qasper/validation.json": "2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93",
+    "outputs/runs/paper1_hybrid_coverage_mmr/predictions.jsonl": "486c197b09bc7c9b60d5e586bc8fd53eed29fbf767562f92705a96b1e7cadae7",
+    "outputs/runs/paper1_sciunit_hybrid_coverage_mmr/predictions.jsonl": "13e2018472277ea0a51309ad0ba73672278be3d92fe8f0f6f5b709ad7a6cfc2e",
+    "data/raw/qasper/test.json": "6e29ad410e6e39aa1936017fb965b30a20eb2e7751997f55b97c9d281aa884e5",
+    "outputs/runs/paper1_final_test_hybrid_retrieval/predictions.jsonl": "26a5f63243dcb8b45277e86639764ff6ddeb2eb973f92b1de3183bfebdd1d317",
+    "outputs/runs/paper1_final_test_sciunit_hybrid_retrieval/predictions.jsonl": "c34082be9ae7a449a5017b5ba75af78f13e8d63b84ede9120200295517551d15"
+  },
+  "provider_calls": 0,
+  "frozen_inputs_modified": false,
+  "runtime_seconds": 110.74608375001117,
+  "kind": "post-hoc fixed-ranking assembly sensitivity; not new retrieval rankings"
+}
