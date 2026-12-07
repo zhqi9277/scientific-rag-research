@@ -39,7 +39,7 @@ def main():
         for name, data in parts.items(): archive.writestr(name, data)
     temporary.replace(path)
     write(base / "workbook_checks.json", {"records": 96, "native_source_links": 96,
-          "human_records_completed": 0, "sha256": file_sha(path)})
+          "human_records_completed_at_packet_creation": 0, "sha256": file_sha(path)})
     print("96 native links checked; human fields blank.")
 
 

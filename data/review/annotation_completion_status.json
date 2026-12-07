@@ -1,10 +1,6 @@
 {
-  "status": "deferred_by_user",
-  "decision_date_client": "2026-12-05",
-  "provider": "taotoken",
-  "model": "deepseek-v4-flash",
-  "reason": "Coding Plan quota unavailable; user chose to finish other revisions first",
-  "pilot_requested_first_passes": 20,
+  "status": "not_started",
+  "description": "A planned expansion of model-assisted relation annotation was not carried out; no labels from it are used.",
   "new_ai_labels_completed": 0,
   "human_decisions_completed": 0,
   "formal_expansion_started": false,

@@ -27,12 +27,13 @@ Input SHA-256 manifests are in each summary.json; official source/license/proven
 are in vendor/. verify_official_rescore.py checks parity independently.
 
 Original-encoder length/overlap controls:
-e3_length_overlap is PARTIAL, stopped at Bailian insufficient_quota. Its vectors and
-checkpoints are retained. Do not cite partial effects as a completed experiment.
+e3_length_overlap is incomplete because the embedding-provider quota was exhausted.
+Its vectors and checkpoints are retained; its partial results are not reported in the
+manuscript.
 
-Authorized second-encoder experiment:
+Second-encoder experiment:
 e3_bge_m3.py uses a locally hosted Ollama-compatible BGE-M3 endpoint. It re-encodes
-ALL query and document vectors; it never reuses historical dense vectors. Sparse
+ALL query and document vectors; it does not reuse the original dense vectors. Sparse
 retrieval and source payloads retain the construction controls. Protocol was frozen
 before retrieval outcomes, including one policy for long embedding inputs. Server
 model digest and pinned official tokenizer revision are recorded. Requests explicitly

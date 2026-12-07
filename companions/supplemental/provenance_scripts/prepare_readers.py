@@ -130,7 +130,7 @@ def main():
                 "models": ["deepseek-v4.1-flash", "glm-5.3-flash"],
                 "endpoint": "http://localhost:5173/v1/chat/completions",
                 "route_identity": "user-authorized local proxy; upstream identity unverified",
-                "env_policy": "Project TAOTOKEN variables resolved; local route/model override explicitly authorized by user, project .env unchanged",
+                "env_policy": "Project TAOTOKEN variables resolved; local route and model override configured by the authors; project .env unchanged",
                 "system_prompt": SYSTEM, "temperature": 0, "max_tokens": 1024,
                 "core_judgments": len(rows) * 2, "pilot_ids": pilot_ids,
                 "pilot_judgments": len(pilot_ids) * len(ARMS) * 2,
