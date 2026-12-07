@@ -1,6 +1,6 @@
 {
   "timestamp_utc": "2026-12-05T06:04:40.107343+00:00",
-  "source": "user confirmation in current chat",
+  "source": "author confirmation",
   "confirmed_official_model_names_and_versions": [
     "deepseek-v4.1-flash",
     "glm-5.3-flash"

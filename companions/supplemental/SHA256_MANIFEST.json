@@ -6,7 +6,7 @@
   "data/diagnostic_analysis/query_scores.jsonl": "0ffe408c998c02671b1e08b388f703da57845575a0da4c988f5fae3c83005f26",
   "data/diagnostic_analysis/summary.json": "94fdcfc69f6e53c3061f8a680dca12dbc3be59bd7385ded3ac59699335870b47",
   "data/human_semantic_review_plan.json": "adc8f89aea80a53f308039fb5b5b08d8deaa98a723901eefe86ce6646c4485c4",
-  "data/model_identity_author_confirmation.json": "f23b77a0d210e89bad0b937519f7ec434090a9cee73981d284186b960dce4d38",
+  "data/model_identity_author_confirmation.json": "9f30f3c0e6b091c035ca991912efbdf278bcfd95760488ee587c2a90afc21122",
   "data/offline_sensitivity/manifest.json": "a446631e3d4d59ebbea5b2ae65d0aa38b6ecd1e0fb3d2eb523185100d7208ebb",
   "data/offline_sensitivity/sensitivity_surfaces.csv": "198c496503b3ac9e1147d5bd1c51669865333feb804e36d55713f65cdb1ce869",
   "data/offline_sensitivity/test_1024_paired_deltas.npz": "3882fe6d9b13d45f702cf52d60d5ce15d5b666525c47e5f317ff60431ee7122a",

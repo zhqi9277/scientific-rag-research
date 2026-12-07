@@ -54,7 +54,7 @@ Download the benchmark originals upstream; they are not duplicated in this repos
 | `results/` | Archived core-study tables, retaining their original score definitions |
 | `companions/supplemental/` | Supplemental numeric records, replay and experiment provenance scripts |
 | `companions/validity/` | Official answer scoring, actual source-coverage checks, evaluator provenance and numeric results |
-| `docs/current_review_status.md` | Scope of model-assisted, recorded human and unrecorded visual reviews |
+| `docs/current_review_status.md` | Scope of the model-assisted audit and the recorded human review |
 | `tests/` | Offline implementation checks on local fixtures |
 
 Original first-reference answer scores and legacy any-touched element-ID coverage remain archived. The official rescoring and actual source-text coverage audits are separately labeled under `companions/validity`; they do not overwrite original tables. The query populations and missingness remain specific to each analysis. Saved records are not the complete official QASPER test population. Citation-ID overlap is not claim-support validation.
@@ -63,7 +63,7 @@ Original first-reference answer scores and legacy any-touched element-ID coverag
 
 Public files support code inspection, numeric replay and small implementation tests. They exclude benchmark full texts, original model answers/prompts, source review packets, human review workbooks, secrets, downloaded models, vector indexes and embedding caches. Some provenance scripts require the original directory layout, source documents, retained study outputs or the separate confidential review archives. Downloading a public benchmark alone cannot reconstruct original hosted responses or historical timing measurements. Study-specific source mappings, predictions and complete records are available from the corresponding author on reasonable request, subject to upstream terms.
 
-Human review was completed in two distinct forms: a recorded 96-answer/citation review by two authors, and an author-confirmed visual review of 148 relation/mapping items without itemwise decisions. No human agreement, mapping accuracy or new gold labels are inferred from the latter. Creation-time status files inside historical snapshots may say pending; the current status document explains the later confirmation. No confidential annotation notes or workbooks are published here.
+Human review consists of a recorded 96-answer/citation review by two authors. The supplemental relation/mapping audit is model-to-model only and supplies no human labels. No annotation notes or workbooks are published here.
 
 ## Optional new retrieval or reader runs
 

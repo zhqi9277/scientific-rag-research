@@ -31,7 +31,7 @@ e3_length_overlap is PARTIAL, stopped at Bailian insufficient_quota. Its vectors
 checkpoints are retained. Do not cite partial effects as a completed experiment.
 
 Authorized second-encoder experiment:
-e3_bge_m3.py uses the user-provided Ollama-compatible BGE-M3 endpoint. It re-encodes
+e3_bge_m3.py uses a locally hosted Ollama-compatible BGE-M3 endpoint. It re-encodes
 ALL query and document vectors; it never reuses historical dense vectors. Sparse
 retrieval and source payloads retain the construction controls. Protocol was frozen
 before retrieval outcomes, including one policy for long embedding inputs. Server
