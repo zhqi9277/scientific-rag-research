@@ -1,22 +1,20 @@
 # Scientific RAG: representation and packing under matched budgets
 
-Code and numeric reproduction artifacts for **When Does Structured Evidence Assembly Help Scientific RAG? Representation--Packing Interactions under Matched Context Budgets** (manuscript under revision).
+Code and numeric reproduction artifacts for **When Does Structured Evidence Assembly Help Scientific RAG? Representation–Packing Interactions under Matched Context Budgets** (manuscript under revision).
 
-The study asks when structured evidence changes the effect of context packing. SciUnit is one experimental representation. Positive evidence-coverage interactions do not establish better answer quality or a preferred deployment: official scoring gives a small negative historical-reader contrast, while two additional-reader contrasts remain inconclusive. Strong lexical and native-hierarchy systems remain competitive, and measured costs are reported separately.
-
-This is the paper-specific public code repository. The core implementation snapshot is **0.1.0-rc.4**, accompanied by separately archived supplemental analyses and the 6 December 2026 validity checks. A citable persistent archive/DOI has not been created. See `CITATION.cff` for manuscript attribution and `PUBLICATION_PROVENANCE.json` for the source archives and packaging scope.
+The evaluation compares how representation and packing affect delivered evidence, answers, and resource cost under matched context budgets. The core implementation is version **0.1.0-rc.4**. [Publication provenance](PUBLICATION_PROVENANCE.json) identifies the archived inputs.
 
 ## Install
 
-Use the existing conda environment `llm-agent` (Python 3.11 or later):
+Use the conda environment `llm-agent` with Python 3.11 or newer.
 
 ```sh
 conda run --no-capture-output -n llm-agent python -m pip install -e ".[dev]"
 ```
 
-The offline checks below need no benchmark download, provider credentials, model weights or API calls. Dependency installation can access package indexes. Use a new output directory for each replay and retain archived results.
+## Offline reproduction
 
-## Quick offline reproduction
+Run these checks from the repository root. They use the included numeric records and do not call model providers.
 
 ```sh
 shasum -a 256 -c SHA256SUMS
@@ -28,49 +26,32 @@ conda run --no-capture-output -n llm-agent python companions/supplemental/replay
 conda run --no-capture-output -n llm-agent python companions/validity/replay_numeric.py
 ```
 
-The core replay checks 96 factorial cells, 128 factorial contrasts and 24 paired outcome contrasts. The supplemental replay verifies expanded weight/depth, additional-reader and PeerQA numeric records. The validity replay checks the official-score and source-coverage means from the supplied per-query numeric files, plus byte identity of the vendored official evaluator. These checks do not regenerate hosted answers or validate semantic correctness. Confidence intervals retain the archived analysis definitions; verifying a saved mean is not recomputing an interval.
+The core replay checks factorial cells, contrasts, paired outcomes, parameter sensitivity and packing examples. The supplemental replay checks weight, retrieval depth, reader and PeerQA results. The validity replay checks saved official-score and source-coverage means and the official evaluator's identity. [Verification record](docs/local_verification_20261207.json)
 
-Local verification on 7 December 2026 passed 90 implementation tests and the core, supplemental and validity numeric checks above; counts and scope are recorded in `docs/local_verification_20261207.json`.
+## Data and files
 
-## Public datasets
+| Benchmark | Upstream source |
+| --- | --- |
+| QASPER | [Ai2 dataset card](https://huggingface.co/datasets/allenai/qasper) |
+| PeerQA | [MTEB retrieval projection](https://huggingface.co/datasets/mteb/PeerQA) |
+| LitQA2 | [LAB-Bench public release](https://github.com/Future-House/LAB-Bench/tree/main/LitQA2) |
 
-Download the benchmark originals upstream; they are not duplicated in this repository:
-
-| Benchmark | Official source | Recorded study input |
-| --- | --- | --- |
-| QASPER | [Ai2 dataset card](https://huggingface.co/datasets/allenai/qasper) | v0.3 original JSON; original dev used as validation |
-| PeerQA | [MTEB retrieval projection](https://huggingface.co/datasets/mteb/PeerQA) | Recorded corpus/query/qrels files and study preprocessing |
-| LitQA2 | [LAB-Bench public release](https://github.com/Future-House/LAB-Bench/tree/main/LitQA2) | 40 official eval IDs; 31 source-mappable evaluable questions |
-
-`DATASET_DOWNLOADS.txt` gives download instructions, and `data/input_checksums.sha256` identifies the archived inputs. `data/litqa2_source_manifest.json` records article access URLs and hashes. Follow `data/README.md` and the `scripts.prepare_*` commands. Upstream main branches and article availability may change; downloading current files does not by itself establish identity with the study inputs.
-
-## Layout
+See [data preparation and input checksums](data/README.md) and [dataset downloads](DATASET_DOWNLOADS.txt) for the study inputs.
 
 | Path | Contents |
 | --- | --- |
-| `src/scirag/` | Parsing, unitization, indexing, retrieval, packing, generation adapters and evaluation |
-| `configs/paper1/` | Recorded core, baseline and external-comparison configurations |
-| `data/replay/` | Text-free candidate memberships, token costs, paired scores and numeric references |
-| `results/` | Archived core-study tables, retaining their original score definitions |
-| `companions/supplemental/` | Supplemental numeric records, replay and experiment provenance scripts |
-| `companions/validity/` | Official answer scoring, actual source-coverage checks, evaluator provenance and numeric results |
-| `docs/current_review_status.md` | Scope of the model-assisted audit and the recorded human review |
-| `tests/` | Offline implementation checks on local fixtures |
+| `src/scirag/` | Retrieval, representation, packing, generation and evaluation |
+| `configs/paper1/` | Recorded experiment configurations |
+| `data/replay/` | Numeric candidate memberships, token costs and paired scores |
+| `results/` | Archived primary results |
+| `companions/supplemental/` | Supplemental numeric results and replay |
+| `companions/validity/` | Official answer scoring and source-text coverage |
+| `tests/` | Offline implementation tests |
 
-Original first-reference answer scores and legacy any-touched element-ID coverage remain archived. The official rescoring and actual source-text coverage audits are separately labeled under `companions/validity`; they do not overwrite original tables. The query populations and missingness remain specific to each analysis. Saved records are not the complete official QASPER test population. Citation-ID overlap is not claim-support validation.
+The deposit provides the implementation and numeric inputs for offline replay. Study-specific source mappings, predictions and complete review records are available from the corresponding author on reasonable request, subject to the benchmark licences. [Review scope](docs/current_review_status.md)
 
-## Reproduction scope
+For new retrieval or reader runs, copy the relevant configuration, configure credentials locally and use a separate output directory.
 
-Public files support code inspection, numeric replay and small implementation tests. They exclude benchmark full texts, original model answers/prompts, source review packets, human review workbooks, secrets, downloaded models, vector indexes and embedding caches. Some provenance scripts require the original directory layout, source documents, retained study outputs or the separate confidential review archives. Downloading a public benchmark alone cannot reconstruct original hosted responses or historical timing measurements. Study-specific source mappings, predictions and complete records are available from the corresponding author on reasonable request, subject to upstream terms.
+## Citation and licences
 
-Human review consists of a recorded 96-answer/citation review by two authors. The supplemental relation/mapping audit is model-to-model only and supplies no human labels. No annotation notes or workbooks are published here.
-
-## Optional new retrieval or reader runs
-
-Historical configurations retain their original provider identity, including Bailian embeddings and the archived reader. New chat/reader/annotation calls use TAOTOKEN configured locally through `TAOTOKEN_API_KEY`, `TAOTOKEN_BASEURL` and `TAOTOKEN_CHAT_MODEL`, with `qa.provider: taotoken` in a separate configuration. Never place credentials in tracked files. New outputs belong in a new directory and must not replace frozen study records. Hosted models can change, so new generations need not match historical answers bit for bit.
-
-The incomplete original-encoder and BGE-M3 length/overlap controls are not reported as completed results and are not included in this public deposit.
-
-## Citation and licence status
-
-Use `CITATION.cff` for the associated manuscript and this repository URL. An author-selected code licence has not yet been specified; no new code licence is assigned by this deposit. Third-party benchmark and vendored evaluator terms remain those of their sources. The official evaluator's original licence and commit/hash provenance are retained under `companions/validity/vendor/`.
+Use [CITATION.cff](CITATION.cff) to cite this software artifact. The associated manuscript is under revision. Repository-wide licensing status appears in the [publication provenance](PUBLICATION_PROVENANCE.json). Third-party terms are documented with the upstream datasets and the [vendored evaluator](companions/validity/vendor/LICENSE).

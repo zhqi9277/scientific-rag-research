@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this research artifact, please cite the associated study."
+message: "Please cite this software artifact if you use it. The associated manuscript is under revision."
 title: "When Does Structured Evidence Assembly Help Scientific RAG? Representation–Packing Interactions under Matched Context Budgets"
 type: software
 version: 0.1.0-rc.4
